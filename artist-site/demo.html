@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get the demo · Léo Sol</title>
+<meta name="description" content="Enter your email and Léo Sol sends you the demo.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#111013">
+<meta property="og:title" content="A Léo Sol demo, just for you">
+<meta property="og:description" content="Drop your email and the demo is yours.">
+<meta property="og:image" content="https://leosolproducts.com/shared/leo_sol_cover_master_3000x3000.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="/shared/favicon-lion.png">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    color: #2B3032; min-height: 100vh;
+    background:
+      radial-gradient(90% 55% at 6% 0%, rgba(223,175,134,.34), transparent 58%),
+      radial-gradient(78% 52% at 98% 4%, rgba(121,189,184,.34), transparent 56%),
+      radial-gradient(66% 66% at 50% 112%, rgba(80,112,112,.16), transparent 60%),
+      linear-gradient(162deg, #F2EEE7 0%, #ECEBE4 50%, #E2E8E3 100%);
+    background-attachment: fixed;
+    -webkit-font-smoothing: antialiased;
+    display: flex; flex-direction: column; align-items: center;
+  }
+  a { color: #507070; }
+  .wrap { width: 100%; max-width: 480px; padding: 28px 22px 48px; }
+  .top { display:flex; justify-content:space-between; align-items:center; margin-bottom:34px; }
+  .logo { font-family:'Cormorant Garamond',serif; font-size:26px; font-weight:500; text-decoration:none; color:#2B3032; }
+  .card { background: rgba(255,255,255,.5); border:1px solid rgba(43,48,50,.1); border-radius:22px; padding:28px 24px; box-shadow:0 40px 80px -56px rgba(40,50,50,.6); }
+  .art { width:100%; aspect-ratio:1; border-radius:14px; overflow:hidden; position:relative; margin-bottom:24px; box-shadow:0 30px 60px -34px rgba(30,40,42,.6); }
+  .art img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:saturate(.9); }
+  .art span { position:absolute; left:16px; bottom:14px; font-size:10.5px; letter-spacing:.24em; text-transform:uppercase; color:rgba(242,238,231,.92); font-weight:600; }
+  .art::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg,transparent 45%,rgba(43,48,50,.5)); }
+  .eyebrow { font-size:10.5px; letter-spacing:.26em; text-transform:uppercase; color:#C49C61; font-weight:600; margin:0 0 10px; }
+  h1 { font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:400; font-size:clamp(2.3rem,9vw,3.2rem); line-height:1; letter-spacing:-.02em; margin:0 0 12px; }
+  p.lede { font-size:15px; line-height:1.65; color:#3a4446; margin:0 0 22px; }
+  label.field { display:block; font-size:12px; letter-spacing:.06em; color:#507070; font-weight:600; margin-bottom:8px; }
+  input[type=email] { width:100%; font:inherit; font-size:16px; padding:14px 16px; border-radius:12px; border:1px solid rgba(43,48,50,.2); background:rgba(255,255,255,.8); color:#2B3032; outline:none; }
+  input[type=email]:focus { border-color:#79BDB8; box-shadow:0 0 0 3px rgba(121,189,184,.25); }
+  .check { display:flex; gap:10px; align-items:flex-start; font-size:13px; color:#3a4446; line-height:1.45; margin:14px 0 18px; }
+  .check input { margin-top:2px; accent-color:#507070; }
+  button { width:100%; font:inherit; font-size:15px; font-weight:500; letter-spacing:.02em; color:#F2EEE7; background:#2B3032; border:0; border-radius:100px; padding:15px 22px; cursor:pointer; transition:background .3s ease; }
+  button:hover { background:#507070; }
+  button[disabled] { opacity:.6; cursor:default; }
+  .hp { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+  .msg { font-size:13.5px; margin:12px 0 0; min-height:1em; color:#9a4a3a; }
+  .fine { font-size:11.5px; color:#7c8a8a; line-height:1.5; margin:16px 0 0; }
+  audio { width:100%; margin:6px 0 18px; }
+  .links { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px; }
+  .links a { text-decoration:none; text-align:center; font-size:13px; color:#2B3032; border:1px solid rgba(43,48,50,.2); border-radius:100px; padding:11px 14px; transition:border-color .3s ease; }
+  .links a:hover { border-color:rgba(121,189,184,.7); }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="logo" href="/">Léo Sol</a>
+    <a href="/" style="font-size:12.5px;text-decoration:none;">léosol.com ↗</a>
+  </div>
+
+  <div class="card">
+    <div class="art"><img src="/shared/RealSol.jpeg" alt=""><span>for the ones who asked</span></div>
+
+    <!-- step 1: email -->
+    <div data-step="form">
+      <p class="eyebrow">Demo · just for you</p>
+      <h1 data-title>Get the demo</h1>
+      <p class="lede" data-blurb>Drop your email and I'll send it straight to you.</p>
+      <form data-form novalidate>
+        <label class="field" for="email">Your email</label>
+        <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required>
+        <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <label class="check"><input type="checkbox" name="news" checked> Also tell me when new music drops.</label>
+        <button type="submit" data-submit>Send me the demo</button>
+        <p class="msg" data-msg role="status" aria-live="polite"></p>
+      </form>
+      <p class="fine">Your email is only used to send this demo and, if you leave the box ticked, news about new music. No spam, ever.</p>
+    </div>
+
+    <!-- step 2: done -->
+    <div data-step="done" hidden>
+      <p class="eyebrow" data-done-eyebrow>It's yours</p>
+      <h1 data-done-title>Demo</h1>
+      <p class="lede" data-done-text>Check your inbox. You can also listen right here.</p>
+      <audio controls preload="none" data-audio></audio>
+      <p class="eyebrow" style="color:#507070;margin-top:6px;">Released music</p>
+      <div class="links">
+        <a href="https://open.spotify.com/artist/48gz5buWhHx61KHK7qmvRn" target="_blank" rel="noopener">Spotify ↗</a>
+        <a href="https://music.apple.com/us/artist/l%C3%A9o-sol/959689512" target="_blank" rel="noopener">Apple Music ↗</a>
+      </div>
+    </div>
+
+    <!-- not live -->
+    <div data-step="missing" hidden>
+      <p class="eyebrow">Hmm</p>
+      <h1>This demo isn't up yet</h1>
+      <p class="lede">The link might have a typo, or I haven't put this one up yet. Check back soon, or listen to what's already out.</p>
+      <div class="links">
+        <a href="https://open.spotify.com/artist/48gz5buWhHx61KHK7qmvRn" target="_blank" rel="noopener">Spotify ↗</a>
+        <a href="https://music.apple.com/us/artist/l%C3%A9o-sol/959689512" target="_blank" rel="noopener">Apple Music ↗</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var m = location.pathname.match(/\/demo\/([A-Za-z0-9-]{1,40})\/?$/);
+  var slug = (m && m[1]) || new URLSearchParams(location.search).get('s') || '';
+  slug = slug.toLowerCase();
+  function $(s){ return document.querySelector(s); }
+  function show(step){
+    var steps = document.querySelectorAll('[data-step]');
+    for (var i=0;i<steps.length;i++) steps[i].hidden = steps[i].getAttribute('data-step') !== step;
+  }
+  var title = 'Demo';
+
+  if (!slug) { show('missing'); return; }
+  fetch('/api/demo?slug=' + encodeURIComponent(slug))
+    .then(function(r){ return r.ok ? r.json() : { live:false }; })
+    .then(function(d){
+      if (!d.live) { show('missing'); return; }
+      title = d.title;
+      $('[data-title]').textContent = d.title;
+      if (d.blurb) $('[data-blurb]').textContent = d.blurb;
+      document.title = d.title + ' · Léo Sol demo';
+    })
+    .catch(function(){ /* leave the form up; POST will report errors */ });
+
+  $('[data-form]').addEventListener('submit', function(e){
+    e.preventDefault();
+    var f = e.target, btn = $('[data-submit]'), msg = $('[data-msg]');
+    var email = f.email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.textContent = 'That email doesn’t look right.'; f.email.focus(); return; }
+    msg.textContent = ''; btn.disabled = true; btn.textContent = 'Sending…';
+    fetch('/api/demo', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ slug: slug, email: email, news: f.news.checked, website: f.website.value })
+    }).then(function(r){ return r.json().then(function(b){ return { status:r.status, body:b }; }); })
+      .then(function(res){
+        var b = res.body || {};
+        if (!b.ok) {
+          msg.textContent = b.error === 'bad_email' ? 'That email doesn’t look right.'
+                          : b.error === 'unknown_demo' ? 'This demo isn’t up anymore.'
+                          : 'Something went wrong. Try again in a minute.';
+          btn.disabled = false; btn.textContent = 'Send me the demo'; return;
+        }
+        $('[data-done-title]').textContent = b.title || title;
+        $('[data-done-text]').textContent = b.emailed ? 'It’s on the way to your inbox. You can also listen right here.'
+          : b.repeat ? 'You already asked for this one. Here it is again.'
+          : 'Here it is. Thank you for listening early.';
+        if (b.url) $('[data-audio]').src = b.url;
+        show('done');
+      })
+      .catch(function(){ msg.textContent = 'Something went wrong. Try again in a minute.'; btn.disabled = false; btn.textContent = 'Send me the demo'; });
+  });
+})();
+</script>
+</body>
+</html>

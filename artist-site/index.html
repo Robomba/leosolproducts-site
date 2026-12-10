@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Léo Sol</title>
-<meta name="description" content="Léo Sol. Music, visuals, and a little more of my life. Listen to Late At Night and follow along.">
+<meta name="description" content="Léo Sol. Léo Sol. Debut EP This Tim3/4 Charm out Dec 18. Listen on Spotify and Apple Music, and read the stories behind the songs.">
 <link rel="canonical" href="https://xn--losol-bsa.com/">
 <meta name="theme-color" content="#111013">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Léo Sol">
 <meta property="og:title" content="Léo Sol">
-<meta property="og:description" content="Music, visuals, and a little more of my life. Listen to Late At Night.">
+<meta property="og:description" content="Debut EP This Tim3/4 Charm out Dec 18. Listen, and read the stories behind the songs.">
 <meta property="og:url" content="https://xn--losol-bsa.com/">
 <meta property="og:image" content="https://leosolproducts.com/shared/leo_sol_cover_master_3000x3000.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Léo Sol">
-<meta name="twitter:description" content="Music, visuals, and a little more of my life. Listen to Late At Night.">
+<meta name="twitter:description" content="Debut EP This Tim3/4 Charm out Dec 18. Listen, and read the stories behind the songs.">
 <meta name="twitter:image" content="https://leosolproducts.com/shared/leo_sol_cover_master_3000x3000.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,7 +46,7 @@
 	    .ls-desk { display:none !important; }
 	    .ls-mob { display:flex !important; }
 	    .ls-hero { grid-template-columns:1fr !important; }
-	    .ls-hero-media { order:-1; min-height:430px !important; }
+	    .ls-hero-media { order:2; min-height:340px !important; }
 	    .ls-2col { grid-template-columns:1fr !important; }
 	    .ls-3col { grid-template-columns:1fr 1fr !important; }
 	    .ls-pad { padding-left:22px !important; padding-right:22px !important; }
@@ -54,7 +54,7 @@
 	  }
 	  @media (max-width: 620px){
 	    .ls-3col { grid-template-columns:1fr !important; }
-	    .ls-hero-media { min-height:470px !important; }
+	    .ls-hero-media { min-height:360px !important; }
 	    .ls-release { padding:22px !important; }
 	    .ls-link-grid { grid-template-columns:1fr !important; }
 	  }
@@ -103,9 +103,8 @@
 	  .h41:hover { color:#2B3032 !important; }
 	  .h42:hover { color:#2B3032 !important; }
 	  .ls-app-label { display:flex; align-items:center; gap:12px; min-width:0; }
-	  [data-nav="about"],
-	  [data-navlink="about"],
-	  [data-about-teaser] { display:none !important; }
+	  .h43:hover { transform:translateY(-2px);background:#3a4446 !important; }
+	  .h44:hover { color:#507070 !important; }
 	  .ls-app-icon {
 	    width:32px;
 	    height:32px;
@@ -162,6 +161,12 @@
             <span>Music</span>
             <span style="height:1.5px;width:15px;border-radius:2px;background:#79BDB8;opacity:0;transition:opacity .3s ease;"></span>
           </a>
+
+        
+          <a class="h2" href="#" data-nav="songs" data-navlink="songs" style="position:relative;display:inline-flex;flex-direction:column;align-items:center;gap:5px;text-decoration:none;font-size:13.5px;letter-spacing:.01em;color:#5f7b7a;font-weight:400;transition:color .3s ease;">
+            <span>Songs &amp; Stories</span>
+            <span style="height:1.5px;width:15px;border-radius:2px;background:#79BDB8;opacity:0;transition:opacity .3s ease;"></span>
+          </a>
         
           <a class="h3" href="#" data-nav="releases" data-navlink="releases" style="position:relative;display:inline-flex;flex-direction:column;align-items:center;gap:5px;text-decoration:none;font-size:13.5px;letter-spacing:.01em;color:#5f7b7a;font-weight:400;transition:color .3s ease;">
             <span>Releases</span>
@@ -214,6 +219,12 @@
           <span style="width:5px;height:5px;border-radius:50%;background:#79BDB8;opacity:0;"></span>
           <span>Music</span>
         </a>
+
+      
+        <a href="#" data-nav="songs" data-navlink="songs" style="display:flex;align-items:center;gap:12px;text-decoration:none;font-size:17px;font-family:'Cormorant Garamond',serif;color:#5f7b7a;font-weight:400;padding:13px 0;">
+          <span style="width:5px;height:5px;border-radius:50%;background:#79BDB8;opacity:0;"></span>
+          <span>Songs &amp; Stories</span>
+        </a>
       
         <a href="#" data-nav="releases" data-navlink="releases" style="display:flex;align-items:center;gap:12px;text-decoration:none;font-size:17px;font-family:'Cormorant Garamond',serif;color:#5f7b7a;font-weight:400;padding:13px 0;">
           <span style="width:5px;height:5px;border-radius:50%;background:#79BDB8;opacity:0;"></span>
@@ -243,26 +254,36 @@
   <!-- ============================================= HOME ============================================= -->
   <section data-page="home">
   <div>
-    <!-- HERO -->
-    <section class="ls-pad" style="max-width:1200px;margin:0 auto;padding:60px 40px 30px;">
+    <!-- HERO: streaming first -->
+    <section class="ls-pad" style="max-width:1200px;margin:0 auto;padding:52px 40px 30px;">
       <div class="ls-hero" style="display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;">
         <div>
-          <p style="font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:#507070;font-weight:600;margin:0 0 26px;">Amateur Singer</p>
-          <h1 style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(4.2rem,11vw,8.4rem);line-height:.86;letter-spacing:-.035em;margin:0 0 26px;">Léo Sol</h1>
-          <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:clamp(1.5rem,3vw,2.3rem);line-height:1.14;letter-spacing:-.01em;color:#3a4446;margin:0 0 36px;max-width:22ch;">Passion project</p>
-          <!-- current release callout -->
-          <a class="h7" href="https://artists.landr.com/991048014626" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:16px;text-decoration:none;background:rgba(255,255,255,.5);border:1px solid rgba(43,48,50,.12);border-radius:16px;padding:12px 18px 12px 12px;box-shadow:0 20px 40px -30px rgba(40,50,50,.6);transition:transform .35s ease,box-shadow .35s ease;">
-            <img src="/shared/leo_sol_cover_master_3000x3000.jpg" alt="Late At Night cover art" style="width:58px;height:58px;border-radius:10px;object-fit:cover;background:#e7e4dc;flex-shrink:0;" />
-            <span style="display:flex;flex-direction:column;gap:4px;">
-              <span style="font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#C49C61;font-weight:600;">Out now · New single</span>
-              <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:21px;color:#2B3032;line-height:1;">Late At Night</span>
-            </span>
-            <span style="margin-left:6px;font-size:12px;letter-spacing:.02em;color:#507070;border-left:1px solid rgba(43,48,50,.14);padding-left:16px;">Listen&nbsp;↗</span>
+          <p style="font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:#507070;font-weight:600;margin:0 0 22px;">Amateur Singer</p>
+          <h1 style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(4.2rem,11vw,8.4rem);line-height:.86;letter-spacing:-.035em;margin:0 0 22px;">Léo Sol</h1>
+          <!-- EP pill -->
+          <a class="h43" href="#" data-nav="songs" style="display:inline-flex;align-items:center;gap:12px;text-decoration:none;background:#2B3032;color:#F2EEE7;border-radius:100px;padding:9px 18px 9px 10px;margin:0 0 30px;box-shadow:0 20px 40px -26px rgba(30,40,42,.8);transition:transform .3s ease,background .3s ease;">
+            <span style="font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;background:#C49C61;color:#2B3032;border-radius:100px;padding:5px 10px;white-space:nowrap;" data-ep-badge>New EP</span>
+            <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;line-height:1;white-space:nowrap;">This Tim3/4 Charm</span>
+            <span style="font-size:12px;opacity:.8;white-space:nowrap;" data-ep-when>Out Fri, Dec 18</span>
           </a>
-          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;">
-            <a class="h8" href="https://open.spotify.com/artist/48gz5buWhHx61KHK7qmvRn?si=6xuZyBgtQoWh4kRtg1sHYg" target="_blank" rel="noopener" style="text-decoration:none;font-size:12.5px;letter-spacing:.02em;color:#2B3032;background:transparent;border:1px solid rgba(43,48,50,.22);border-radius:100px;padding:9px 18px;transition:background .3s ease,border-color .3s ease;">Spotify</a>
-            <a class="h9" href="https://music.apple.com/us/artist/léo-sol/959689512" target="_blank" rel="noopener" style="text-decoration:none;font-size:12.5px;letter-spacing:.02em;color:#2B3032;background:transparent;border:1px solid rgba(43,48,50,.22);border-radius:100px;padding:9px 18px;transition:background .3s ease,border-color .3s ease;">Apple Music</a>
-            <a class="h10" href="https://on.soundcloud.com/jNH9nKQ5KQEPR1El64" target="_blank" rel="noopener" style="text-decoration:none;font-size:12.5px;letter-spacing:.02em;color:#2B3032;background:transparent;border:1px solid rgba(43,48,50,.22);border-radius:100px;padding:9px 18px;transition:background .3s ease,border-color .3s ease;">SoundCloud</a>
+          <p style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#7c8a8a;font-weight:600;margin:0 0 12px;">Listen on</p>
+          <div class="ls-link-grid" style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;max-width:520px;">
+            <a class="h26" href="https://open.spotify.com/artist/48gz5buWhHx61KHK7qmvRn" target="_blank" rel="noopener" aria-label="Léo Sol on Spotify" style="display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;background:rgba(255,255,255,.55);border:1px solid rgba(43,48,50,.1);border-radius:14px;padding:14px 16px;transition:transform .3s ease,border-color .3s ease,background .3s ease;">
+              <span class="ls-app-label"><span class="ls-app-icon spotify" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5.6 8.8c4.6-1.4 9.6-.8 13.2 1.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M6.7 12.2c3.7-1 7.5-.6 10.5 1.1" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/><path d="M7.6 15.4c2.8-.7 5.3-.4 7.6.9" stroke="currentColor" stroke-width="1.55" stroke-linecap="round"/></svg></span><span style="font-size:15px;color:#2B3032;font-weight:500;">Spotify</span></span>
+              <span style="font-size:13px;color:#507070;">↗</span>
+            </a>
+            <a class="h27" href="https://music.apple.com/us/artist/l%C3%A9o-sol/959689512" target="_blank" rel="noopener" aria-label="Léo Sol on Apple Music" style="display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;background:rgba(255,255,255,.55);border:1px solid rgba(43,48,50,.1);border-radius:14px;padding:14px 16px;transition:transform .3s ease,border-color .3s ease,background .3s ease;">
+              <span class="ls-app-label"><span class="ls-app-icon apple" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M16.8 4.8v10.3a3.1 3.1 0 1 1-1.5-2.7V7.2L9.4 8.4v8.3a3.1 3.1 0 1 1-1.5-2.7V6.9l8.9-2.1Z" fill="currentColor"/></svg></span><span style="font-size:15px;color:#2B3032;font-weight:500;">Apple Music</span></span>
+              <span style="font-size:13px;color:#507070;">↗</span>
+            </a>
+            <a class="h28" href="https://on.soundcloud.com/jNH9nKQ5KQEPR1El64" target="_blank" rel="noopener" aria-label="Léo Sol on SoundCloud" style="display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;background:rgba(255,255,255,.55);border:1px solid rgba(43,48,50,.1);border-radius:14px;padding:14px 16px;transition:transform .3s ease,border-color .3s ease,background .3s ease;">
+              <span class="ls-app-label"><span class="ls-app-icon soundcloud" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 16V9.5M12 16V8M6 16v-4.5M3.5 16v-2.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M14.5 16h4.2a2.8 2.8 0 0 0 0-5.6 4.6 4.6 0 0 0-4.2-3.4V16Z" fill="currentColor"/></svg></span><span style="font-size:15px;color:#2B3032;font-weight:500;">SoundCloud</span></span>
+              <span style="font-size:13px;color:#507070;">↗</span>
+            </a>
+            <a class="h29" href="https://www.youtube.com/@Leo_Sol8" target="_blank" rel="noopener" aria-label="Léo Sol on YouTube" style="display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;background:rgba(255,255,255,.55);border:1px solid rgba(43,48,50,.1);border-radius:14px;padding:14px 16px;transition:transform .3s ease,border-color .3s ease,background .3s ease;">
+              <span class="ls-app-label"><span class="ls-app-icon youtube" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9.5 8.2v7.6l6.4-3.8-6.4-3.8Z" fill="currentColor"/></svg></span><span style="font-size:15px;color:#2B3032;font-weight:500;">YouTube</span></span>
+              <span style="font-size:13px;color:#507070;">↗</span>
+            </a>
           </div>
         </div>
         <!-- RealSol media -->
@@ -275,34 +296,43 @@
       </div>
     </section>
 
-    <!-- LISTEN: Spotify + Apple Music artist pages -->
-    <section class="ls-pad" style="max-width:1200px;margin:0 auto;padding:10px 40px 0;">
-      <div class="ls-link-grid" style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;">
-        <a class="h26" href="https://open.spotify.com/artist/48gz5buWhHx61KHK7qmvRn" target="_blank" rel="noopener" aria-label="Léo Sol on Spotify" style="display:flex;align-items:center;justify-content:space-between;gap:16px;text-decoration:none;background:rgba(255,255,255,.42);border:1px solid rgba(43,48,50,.1);border-radius:14px;padding:18px 20px;transition:transform .3s ease,border-color .3s ease,background .3s ease;">
-          <span class="ls-app-label"><span class="ls-app-icon spotify" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5.6 8.8c4.6-1.4 9.6-.8 13.2 1.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M6.7 12.2c3.7-1 7.5-.6 10.5 1.1" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/><path d="M7.6 15.4c2.8-.7 5.3-.4 7.6.9" stroke="currentColor" stroke-width="1.55" stroke-linecap="round"/></svg></span><span><span style="display:block;font-size:15px;color:#2B3032;font-weight:500;">Spotify</span><span style="display:block;font-size:12.5px;color:#5f7b7a;margin-top:2px;">Léo Sol · artist page</span></span></span>
-          <span style="font-size:12.5px;letter-spacing:.02em;color:#507070;white-space:nowrap;">Listen ↗</span>
-        </a>
-        <a class="h27" href="https://music.apple.com/us/artist/l%C3%A9o-sol/959689512" target="_blank" rel="noopener" aria-label="Léo Sol on Apple Music" style="display:flex;align-items:center;justify-content:space-between;gap:16px;text-decoration:none;background:rgba(255,255,255,.42);border:1px solid rgba(43,48,50,.1);border-radius:14px;padding:18px 20px;transition:transform .3s ease,border-color .3s ease,background .3s ease;">
-          <span class="ls-app-label"><span class="ls-app-icon apple" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M16.8 4.8v10.3a3.1 3.1 0 1 1-1.5-2.7V7.2L9.4 8.4v8.3a3.1 3.1 0 1 1-1.5-2.7V6.9l8.9-2.1Z" fill="currentColor"/></svg></span><span><span style="display:block;font-size:15px;color:#2B3032;font-weight:500;">Apple Music</span><span style="display:block;font-size:12.5px;color:#5f7b7a;margin-top:2px;">Léo Sol · artist page</span></span></span>
-          <span style="font-size:12.5px;letter-spacing:.02em;color:#507070;white-space:nowrap;">Listen ↗</span>
-        </a>
-      </div>
-    </section>
-
-    <!-- CURRENT RELEASE BAND -->
-    <section class="ls-pad" style="max-width:1200px;margin:0 auto;padding:70px 40px;">
+    <!-- EP BAND -->
+    <section class="ls-pad" style="max-width:1200px;margin:0 auto;padding:60px 40px;">
       <div class="ls-release" style="display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:center;background:rgba(255,255,255,.4);border:1px solid rgba(43,48,50,.1);border-radius:22px;padding:34px;box-shadow:0 40px 80px -56px rgba(40,50,50,.6);">
-        <img src="/shared/leo_sol_cover_master_3000x3000.jpg" alt="Late At Night cover art" style="width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;background:#e7e4dc;box-shadow:0 30px 60px -34px rgba(30,40,42,.6);" />
+        <!-- EP_COVER: swap this tile for <img src="/shared/ep-cover.jpg"> once the cover is in the repo -->
+        <div aria-label="This Tim3/4 Charm" style="position:relative;width:100%;aspect-ratio:1;border-radius:14px;overflow:hidden;background:radial-gradient(80% 70% at 20% 10%, rgba(223,175,134,.55), transparent 60%),radial-gradient(70% 70% at 90% 90%, rgba(121,189,184,.45), transparent 60%),#2B3032;box-shadow:0 30px 60px -34px rgba(30,40,42,.6);display:flex;flex-direction:column;justify-content:flex-end;padding:26px;">
+          <span style="font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:rgba(242,238,231,.75);font-weight:600;margin-bottom:10px;">Léo Sol · EP</span>
+          <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(2.2rem,4.4vw,3.4rem);line-height:.95;color:#F2EEE7;">This Tim3/4 Charm</span>
+          <span style="font-family:'Cormorant Garamond',serif;font-size:19px;color:rgba(242,238,231,.8);margin-top:8px;">(A Contemporary Clown)</span>
+        </div>
         <div>
-          <p style="font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:#C49C61;font-weight:600;margin:0 0 16px;">Current release · Single</p>
-          <h2 style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:clamp(2.6rem,5vw,4rem);line-height:.98;letter-spacing:-.02em;margin:0 0 18px;">Late At Night</h2>
-          <p style="font-size:15.5px;line-height:1.7;color:#3a4446;margin:0 0 26px;max-width:44ch;">First song EVER, out on all platforms.</p>
+          <p style="font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:#C49C61;font-weight:600;margin:0 0 16px;" data-ep-eyebrow>Debut EP · Out Fri, Dec 18</p>
+          <h2 style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:clamp(2.4rem,4.6vw,3.6rem);line-height:.98;letter-spacing:-.02em;margin:0 0 22px;">Four songs, almost a year in the making.</h2>
+          <ol style="list-style:none;margin:0 0 26px;padding:0;border-top:1px solid rgba(43,48,50,.1);">
+            <li><a class="h44" href="#" data-nav="songs" style="display:flex;gap:16px;align-items:baseline;text-decoration:none;color:#2B3032;padding:12px 2px;border-bottom:1px solid rgba(43,48,50,.1);"><span style="font-size:12px;color:#7c8a8a;width:18px;">01</span><span style="font-family:'Cormorant Garamond',serif;font-size:22px;flex:1;">Not A Leo</span><span style="font-size:12px;color:#507070;">Story ↗</span></a></li>
+            <li><a class="h44" href="#" data-nav="songs" style="display:flex;gap:16px;align-items:baseline;text-decoration:none;color:#2B3032;padding:12px 2px;border-bottom:1px solid rgba(43,48,50,.1);"><span style="font-size:12px;color:#7c8a8a;width:18px;">02</span><span style="font-family:'Cormorant Garamond',serif;font-size:22px;flex:1;">Circles</span><span style="font-size:12px;color:#507070;">Story ↗</span></a></li>
+            <li><a class="h44" href="#" data-nav="songs" style="display:flex;gap:16px;align-items:baseline;text-decoration:none;color:#2B3032;padding:12px 2px;border-bottom:1px solid rgba(43,48,50,.1);"><span style="font-size:12px;color:#7c8a8a;width:18px;">03</span><span style="font-family:'Cormorant Garamond',serif;font-size:22px;flex:1;">Stolen Art: Her World</span><span style="font-size:12px;color:#507070;">Story ↗</span></a></li>
+            <li><a class="h44" href="#" data-nav="songs" style="display:flex;gap:16px;align-items:baseline;text-decoration:none;color:#2B3032;padding:12px 2px;border-bottom:1px solid rgba(43,48,50,.1);"><span style="font-size:12px;color:#7c8a8a;width:18px;">04</span><span style="font-family:'Cormorant Garamond',serif;font-size:22px;flex:1;">Contemporary Clown</span><span style="font-size:12px;color:#507070;">Story ↗</span></a></li>
+          </ol>
           <div style="display:flex;flex-wrap:wrap;gap:10px;">
-            <a class="h11" href="https://artists.landr.com/991048014626" target="_blank" rel="noopener" style="text-decoration:none;font-size:13px;letter-spacing:.02em;color:#F2EEE7;background:#2B3032;border-radius:100px;padding:11px 22px;transition:background .3s ease;">Stream everywhere ↗</a>
-            <a class="h12" href="#" data-nav="releases" style="text-decoration:none;font-size:13px;letter-spacing:.02em;color:#2B3032;border:1px solid rgba(43,48,50,.22);border-radius:100px;padding:11px 22px;transition:border-color .3s ease;">All releases</a>
+            <a class="h11" href="https://open.spotify.com/artist/48gz5buWhHx61KHK7qmvRn" target="_blank" rel="noopener" style="text-decoration:none;font-size:13px;letter-spacing:.02em;color:#F2EEE7;background:#2B3032;border-radius:100px;padding:11px 22px;transition:background .3s ease;">Follow on Spotify ↗</a>
+            <a class="h12" href="#" data-nav="songs" style="text-decoration:none;font-size:13px;letter-spacing:.02em;color:#2B3032;border:1px solid rgba(43,48,50,.22);border-radius:100px;padding:11px 22px;transition:border-color .3s ease;">Songs &amp; stories</a>
           </div>
         </div>
       </div>
+    </section>
+
+    <!-- LATE AT NIGHT (first single) -->
+    <section class="ls-pad" style="max-width:1200px;margin:0 auto;padding:0 40px 40px;">
+      <a class="h7" href="https://artists.landr.com/991048014626" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:18px;text-decoration:none;background:rgba(255,255,255,.42);border:1px solid rgba(43,48,50,.1);border-radius:16px;padding:14px 20px 14px 14px;transition:transform .35s ease,box-shadow .35s ease;">
+        <img src="/shared/leo_sol_cover_master_3000x3000.jpg" alt="Late At Night cover art" style="width:64px;height:64px;border-radius:10px;object-fit:cover;background:#e7e4dc;flex-shrink:0;" />
+        <span style="display:flex;flex-direction:column;gap:4px;flex:1;min-width:0;">
+          <span style="font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#79BDB8;font-weight:600;">Out now · First single</span>
+          <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:#2B3032;line-height:1;">Late At Night</span>
+          <span style="font-size:12.5px;color:#7c8a8a;">First song EVER, out on all platforms.</span>
+        </span>
+        <span style="font-size:12.5px;color:#507070;white-space:nowrap;">Stream ↗</span>
+      </a>
     </section>
 
     <!-- VISUAL STRIP -->
@@ -329,7 +359,7 @@
 
     <!-- ABOUT TEASER -->
 	    <section data-about-teaser class="ls-pad" style="max-width:1000px;margin:0 auto;padding:60px 40px 40px;text-align:center;">
-      <p style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.28;letter-spacing:-.015em;color:#2B3032;margin:0 0 24px;">Léo Sol is a 21 year old college student.</p>
+      <p style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.28;letter-spacing:-.015em;color:#2B3032;margin:0 0 24px;">A 21 year old college student, making music on the side of everything else.</p>
       <a class="h16" href="#" data-nav="about" style="text-decoration:none;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:#507070;border-bottom:1px solid rgba(80,112,112,.4);padding-bottom:3px;">Read more</a>
     </section>
   </div>
@@ -364,6 +394,17 @@
   </div>
   </section>
 
+  <!-- ============================================= SONGS & STORIES ============================================= -->
+  <section data-page="songs">
+  <div class="ls-pad" style="max-width:1000px;margin:0 auto;padding:64px 40px 40px;">
+    <p style="font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#507070;font-weight:600;margin:0 0 18px;">Songs &amp; stories</p>
+    <h1 style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(3rem,7vw,5.4rem);line-height:.9;letter-spacing:-.03em;margin:0 0 20px;max-width:15ch;">The story behind every song</h1>
+    <p style="font-size:16px;line-height:1.7;color:#3a4446;max-width:54ch;margin:0 0 48px;">What I was going through, where I was when I made them, and what they mean to me. Some come with the demo too.</p>
+    <!-- Cards are built from the SONGS list in the script at the bottom of this page. -->
+    <div data-songs style="display:flex;flex-direction:column;gap:18px;"></div>
+  </div>
+  </section>
+
   <!-- ============================================= RELEASES ============================================= -->
   <section data-page="releases">
   <div class="ls-pad" style="max-width:1200px;margin:0 auto;padding:64px 40px 40px;">
@@ -373,6 +414,16 @@
 
     <!-- release list -->
     <div style="display:flex;flex-direction:column;gap:14px;">
+      <!-- EP -->
+      <div class="h21" style="display:flex;align-items:center;gap:22px;background:rgba(255,255,255,.42);border:1px solid rgba(43,48,50,.1);border-radius:16px;padding:16px 20px;transition:transform .35s ease;">
+        <div aria-hidden="true" style="width:78px;height:78px;border-radius:10px;flex-shrink:0;background:radial-gradient(80% 70% at 20% 10%, rgba(223,175,134,.55), transparent 60%),radial-gradient(70% 70% at 90% 90%, rgba(121,189,184,.45), transparent 60%),#2B3032;"></div>
+        <div style="flex:1;min-width:0;">
+          <span style="display:inline-block;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:#C49C61;font-weight:600;margin-bottom:6px;" data-ep-release-tag>EP · Out Fri, Dec 18</span>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:26px;line-height:1;margin:0;">This Tim3/4 Charm (A Contemporary Clown)</h3>
+          <p style="font-size:12.5px;color:#7c8a8a;margin:6px 0 0;">Not A Leo · Circles · Stolen Art: Her World · Contemporary Clown</p>
+        </div>
+        <a class="h22" href="#" data-nav="songs" style="text-decoration:none;font-size:12.5px;color:#2B3032;border:1px solid rgba(43,48,50,.2);border-radius:100px;padding:9px 18px;white-space:nowrap;transition:border-color .3s ease;">Stories</a>
+      </div>
       <!-- current -->
       <div class="h21" style="display:flex;align-items:center;gap:22px;background:rgba(255,255,255,.42);border:1px solid rgba(43,48,50,.1);border-radius:16px;padding:16px 20px;transition:transform .35s ease;">
         <img src="/shared/leo_sol_cover_master_3000x3000.jpg" alt="Late At Night cover art" style="width:78px;height:78px;border-radius:10px;object-fit:cover;background:#e7e4dc;flex-shrink:0;" />
@@ -426,7 +477,17 @@
     <p style="font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#507070;font-weight:600;margin:0 0 18px;">About</p>
     <div class="ls-2col" style="display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start;">
       <div>
-	        <h1 style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(2.6rem,6vw,4.6rem);line-height:.94;letter-spacing:-.03em;margin:0 0 28px;">I don’t feel like im big enough to have an about me :(</h1>
+        <!-- DRAFT COPY: Ro to rewrite in their own words before this goes live -->
+        <h1 style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(2.6rem,6vw,4.6rem);line-height:.94;letter-spacing:-.03em;margin:0 0 28px;">Hi, I’m Léo Sol.</h1>
+        <div style="font-size:16.5px;line-height:1.75;color:#3a4446;max-width:54ch;">
+          <p style="margin:0 0 18px;">I’m a 21 year old college student who makes music on the side of everything else. I still call myself an amateur singer, and I kind of like it that way.</p>
+          <p style="margin:0 0 18px;">I started working on my first EP, <em>This Tim3/4 Charm (A Contemporary Clown)</em>, in January 2026. It comes out December 18.</p>
+          <p style="margin:0 0 28px;">This site is where I put the songs, the stories behind them, and a bit more of my life.</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <a class="h17" href="#" data-nav="songs" style="text-decoration:none;font-size:13px;color:#F2EEE7;background:#2B3032;border-radius:100px;padding:11px 22px;transition:background .3s ease;">Read the song stories</a>
+          <a class="h18" href="#" data-nav="visuals" style="text-decoration:none;font-size:13px;color:#2B3032;border:1px solid rgba(43,48,50,.2);border-radius:100px;padding:11px 22px;transition:border-color .3s ease;">A bit more of my life</a>
+        </div>
       </div>
       <div>
         <div style="position:relative;border-radius:18px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 40px 80px -50px rgba(30,40,42,.6);margin-bottom:22px;">
@@ -570,13 +631,92 @@
 
   document.addEventListener('click', function(e){
     var t = e.target.closest('[data-nav]');
-    if (t){ e.preventDefault(); showPage(t.getAttribute('data-nav')); return; }
+    if (t){ e.preventDefault(); var pg = t.getAttribute('data-nav'); showPage(pg); try { history.replaceState(null, '', pg === 'home' ? location.pathname : '#' + pg); } catch(_){} return; }
     if (e.target.closest('[data-menu-toggle]')){ e.preventDefault();
       setMenu(!menuOpen); return; }
     if (e.target.closest('[data-menu-close]')){ closeMenu(); return; }
   });
 
-  document.addEventListener('DOMContentLoaded', function(){ showPage('home'); });
+  // #songs, #about, ... open that page directly (handy for links in bio)
+  function pageFromHash(){
+    var p = (location.hash || '').replace('#','');
+    return document.querySelector('main [data-page="' + p.replace(/[^a-z]/g,'') + '"]') ? p : 'home';
+  }
+  document.addEventListener('DOMContentLoaded', function(){ showPage(pageFromHash()); });
+  window.addEventListener('hashchange', function(){ showPage(pageFromHash()); });
+})();
+
+
+// ================= SONGS & STORIES =================
+// Ro: fill in each song's three story fields in your own words. Empty fields are hidden,
+// and a song with no story yet shows "Story coming soon".
+// demo: the slug of a live demo in api/_demos.js (léosol.com/demo/<slug>), or '' for none.
+var SONGS = [
+  { title: 'Not A Leo', from: 'This Tim3/4 Charm · Track 1', status: 'ep',
+    about: '', making: '', meaning: '', demo: '' },
+  { title: 'Circles', from: 'This Tim3/4 Charm · Track 2', status: 'ep',
+    about: '', making: '', meaning: '', demo: '' },
+  { title: 'Stolen Art: Her World', from: 'This Tim3/4 Charm · Track 3', status: 'ep',
+    about: '', making: '', meaning: '', demo: '' },
+  { title: 'Contemporary Clown', from: 'This Tim3/4 Charm · Track 4', status: 'ep',
+    about: '', making: '', meaning: '', demo: '' },
+  { title: 'Late At Night', from: 'Single', status: 'out',
+    about: '', making: '', meaning: 'My first song ever.', demo: '' }
+];
+var EP_RELEASE = new Date('2026-12-18T05:00:00Z'); // midnight ET, Fri Dec 18
+
+(function(){
+  var released = Date.now() >= EP_RELEASE.getTime();
+  function el(tag, style, text){ var e = document.createElement(tag); if (style) e.setAttribute('style', style); if (text != null) e.textContent = text; return e; }
+
+  // EP countdown text
+  var days = Math.ceil((EP_RELEASE.getTime() - Date.now()) / 86400000);
+  var when = released ? 'Out now' : (days <= 1 ? 'Out tomorrow' : 'Out Fri, Dec 18 · ' + days + ' days');
+  var w = document.querySelector('[data-ep-when]'); if (w) w.textContent = when;
+  var eb = document.querySelector('[data-ep-eyebrow]'); if (eb) eb.textContent = released ? 'Debut EP · Out now' : 'Debut EP · Out Fri, Dec 18';
+  var bd = document.querySelector('[data-ep-badge]'); if (bd && released) bd.textContent = 'Out now';
+  var rt = document.querySelector('[data-ep-release-tag]'); if (rt && released) rt.textContent = 'EP · Out now';
+
+  var box = document.querySelector('[data-songs]');
+  if (!box) return;
+  SONGS.forEach(function(s){
+    var card = el('article', 'background:rgba(255,255,255,.45);border:1px solid rgba(43,48,50,.1);border-radius:20px;padding:28px 30px;box-shadow:0 30px 70px -56px rgba(40,50,50,.6);');
+    var head = el('div', 'display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 20px;margin-bottom:18px;');
+    var left = el('div');
+    left.appendChild(el('p', 'font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:#7c8a8a;font-weight:600;margin:0 0 8px;', s.from));
+    left.appendChild(el('h2', "font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:clamp(2rem,4vw,2.8rem);line-height:1;margin:0;", s.title));
+    head.appendChild(left);
+    var isOut = s.status === 'out' || released;
+    head.appendChild(el('span', 'font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;border-radius:100px;padding:6px 12px;' +
+      (isOut ? 'color:#2B3032;background:rgba(121,189,184,.3);' : 'color:#2B3032;background:rgba(196,156,97,.28);'),
+      isOut ? 'Out now' : 'Out Dec 18'));
+    card.appendChild(head);
+
+    var parts = [['What it’s about', s.about], ['Where I was making it', s.making], ['What it means to me', s.meaning]];
+    var any = false;
+    var grid = el('div', 'display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px 28px;');
+    parts.forEach(function(p){
+      if (!p[1]) return; any = true;
+      var d = el('div');
+      d.appendChild(el('h3', 'font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:#507070;margin:0 0 8px;', p[0]));
+      d.appendChild(el('p', 'font-size:15px;line-height:1.7;color:#3a4446;margin:0;', p[1]));
+      grid.appendChild(d);
+    });
+    if (any) card.appendChild(grid);
+    else card.appendChild(el('p', "font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;color:#7c8a8a;margin:0;", 'Story coming soon.'));
+
+    var row = el('div', 'display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;');
+    if (s.demo) {
+      var a = el('a', 'text-decoration:none;font-size:13px;color:#F2EEE7;background:#2B3032;border-radius:100px;padding:10px 20px;', 'Get the demo ↗');
+      a.href = '/demo/' + encodeURIComponent(s.demo); row.appendChild(a);
+    }
+    if (isOut) {
+      var sp = el('a', 'text-decoration:none;font-size:13px;color:#2B3032;border:1px solid rgba(43,48,50,.2);border-radius:100px;padding:10px 20px;', 'Listen ↗');
+      sp.href = 'https://open.spotify.com/artist/48gz5buWhHx61KHK7qmvRn'; sp.target = '_blank'; sp.rel = 'noopener'; row.appendChild(sp);
+    }
+    if (row.childNodes.length) card.appendChild(row);
+    box.appendChild(card);
+  });
 })();
 
 </script>

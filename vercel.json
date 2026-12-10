@@ -49,6 +49,46 @@
   ],
   "rewrites": [
     {
+      "source": "/demo",
+      "has": [
+        {
+          "type": "host",
+          "value": "xn--losol-bsa.com"
+        }
+      ],
+      "destination": "/artist-site/demo.html"
+    },
+    {
+      "source": "/demo/:slug",
+      "has": [
+        {
+          "type": "host",
+          "value": "xn--losol-bsa.com"
+        }
+      ],
+      "destination": "/artist-site/demo.html"
+    },
+    {
+      "source": "/demo",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.xn--losol-bsa.com"
+        }
+      ],
+      "destination": "/artist-site/demo.html"
+    },
+    {
+      "source": "/demo/:slug",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.xn--losol-bsa.com"
+        }
+      ],
+      "destination": "/artist-site/demo.html"
+    },
+    {
       "source": "/setcheck",
       "destination": "/setcheck.html"
     },
