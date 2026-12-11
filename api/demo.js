@@ -67,7 +67,7 @@ async function sendDemoEmail(email, demo) {
   const html = `<div style="font-family:Georgia,serif;color:#2B3032;max-width:480px;margin:0 auto;padding:24px">
 <p style="font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#507070">Léo Sol · demo</p>
 <h1 style="font-weight:400;font-style:italic;font-size:32px;margin:0 0 12px">${esc(demo.title)}</h1>
-<p style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6">Here's the demo you asked for. It's rough on purpose, thank you for listening early.</p>
+<p style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6">Here's the demo you asked for.</p>
 <p><a href="${SITE}${demo.file}" style="display:inline-block;background:#2B3032;color:#F2EEE7;text-decoration:none;border-radius:100px;padding:12px 24px;font-family:Arial,sans-serif;font-size:14px">Listen to the demo</a></p>
 <p style="font-family:Arial,sans-serif;font-size:13px;color:#5f7b7a">Or open it on the site: <a href="${link}" style="color:#507070">${link}</a></p>
 <p style="font-family:Arial,sans-serif;font-size:13px;color:#5f7b7a">Léo Sol · <a href="${SITE}" style="color:#507070">léosol.com</a></p></div>`;

@@ -13,7 +13,7 @@ module.exports = {
   example: {
     live: false,
     title: 'Untitled demo',
-    blurb: 'A rough idea from the notes app. Not finished, not mixed, just the feeling.',
+    blurb: '',
     file: '/demo-files/example.mp3',
   },
 };

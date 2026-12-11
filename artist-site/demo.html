@@ -7,8 +7,8 @@
 <meta name="description" content="Enter your email and Léo Sol sends you the demo.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#111013">
-<meta property="og:title" content="A Léo Sol demo, just for you">
-<meta property="og:description" content="Drop your email and the demo is yours.">
+<meta property="og:title" content="Léo Sol demo">
+<meta property="og:description" content="Enter your email to get the demo.">
 <meta property="og:image" content="https://leosolproducts.com/shared/leo_sol_cover_master_3000x3000.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -67,13 +67,13 @@
   </div>
 
   <div class="card">
-    <div class="art"><img src="/shared/RealSol.jpeg" alt=""><span>for the ones who asked</span></div>
+    <div class="art"><img src="/shared/this-tim3-4-charm-cover.jpg" alt=""></div>
 
     <!-- step 1: email -->
     <div data-step="form">
-      <p class="eyebrow">Demo · just for you</p>
+      <p class="eyebrow">Demo</p>
       <h1 data-title>Get the demo</h1>
-      <p class="lede" data-blurb>Drop your email and I'll send it straight to you.</p>
+      <p class="lede" data-blurb>Enter your email to get the demo.</p>
       <form data-form novalidate>
         <label class="field" for="email">Your email</label>
         <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required>
@@ -82,14 +82,14 @@
         <button type="submit" data-submit>Send me the demo</button>
         <p class="msg" data-msg role="status" aria-live="polite"></p>
       </form>
-      <p class="fine">Your email is only used to send this demo and, if you leave the box ticked, news about new music. No spam, ever.</p>
+      <p class="fine">Your email is only used to send this demo, and news about new music if the box is ticked.</p>
     </div>
 
     <!-- step 2: done -->
     <div data-step="done" hidden>
-      <p class="eyebrow" data-done-eyebrow>It's yours</p>
+      <p class="eyebrow" data-done-eyebrow>Sent</p>
       <h1 data-done-title>Demo</h1>
-      <p class="lede" data-done-text>Check your inbox. You can also listen right here.</p>
+      <p class="lede" data-done-text>Check your inbox. You can also listen here.</p>
       <audio controls preload="none" data-audio></audio>
       <p class="eyebrow" style="color:#507070;margin-top:6px;">Released music</p>
       <div class="links">
@@ -100,9 +100,8 @@
 
     <!-- not live -->
     <div data-step="missing" hidden>
-      <p class="eyebrow">Hmm</p>
-      <h1>This demo isn't up yet</h1>
-      <p class="lede">The link might have a typo, or I haven't put this one up yet. Check back soon, or listen to what's already out.</p>
+            <h1>This demo isn't up yet</h1>
+      <p class="lede">This link doesn't match a demo yet.</p>
       <div class="links">
         <a href="https://open.spotify.com/artist/48gz5buWhHx61KHK7qmvRn" target="_blank" rel="noopener">Spotify ↗</a>
         <a href="https://music.apple.com/us/artist/l%C3%A9o-sol/959689512" target="_blank" rel="noopener">Apple Music ↗</a>
@@ -154,9 +153,9 @@
           btn.disabled = false; btn.textContent = 'Send me the demo'; return;
         }
         $('[data-done-title]').textContent = b.title || title;
-        $('[data-done-text]').textContent = b.emailed ? 'It’s on the way to your inbox. You can also listen right here.'
-          : b.repeat ? 'You already asked for this one. Here it is again.'
-          : 'Here it is. Thank you for listening early.';
+        $('[data-done-text]').textContent = b.emailed ? 'Check your inbox. You can also listen here.'
+          : b.repeat ? 'You already asked for this one. Here it is.'
+          : 'Here it is.';
         if (b.url) $('[data-audio]').src = b.url;
         show('done');
       })
