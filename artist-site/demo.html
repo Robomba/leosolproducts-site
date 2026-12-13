@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#111013">
 <meta property="og:title" content="Léo Sol demo">
-<meta property="og:description" content="Enter your email to get the demo.">
+<meta property="og:description" content="Enter your email to get the demos.">
 <meta property="og:image" content="https://leosolproducts.com/shared/leo_sol_cover_master_3000x3000.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -73,16 +73,16 @@
     <div data-step="form">
       <p class="eyebrow">Demo</p>
       <h1 data-title>Get the demo</h1>
-      <p class="lede" data-blurb>Enter your email to get the demo.</p>
+      <p class="lede" data-blurb>Enter your email to get the demos.</p>
       <form data-form novalidate>
         <label class="field" for="email">Your email</label>
         <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required>
         <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
         <label class="check"><input type="checkbox" name="news" checked> Also tell me when new music drops.</label>
-        <button type="submit" data-submit>Send me the demo</button>
+        <button type="submit" data-submit>Send me the demos</button>
         <p class="msg" data-msg role="status" aria-live="polite"></p>
       </form>
-      <p class="fine">Your email is only used to send this demo, and news about new music if the box is ticked.</p>
+      <p class="fine">Your email is only used to send these demos, and news about new music if the box is ticked.</p>
     </div>
 
     <!-- step 2: done -->
@@ -90,7 +90,7 @@
       <p class="eyebrow" data-done-eyebrow>Sent</p>
       <h1 data-done-title>Demo</h1>
       <p class="lede" data-done-text>Check your inbox. You can also listen here.</p>
-      <audio controls preload="none" data-audio></audio>
+      <div data-tracks></div>
       <p class="eyebrow" style="color:#507070;margin-top:6px;">Released music</p>
       <div class="links">
         <a href="https://open.spotify.com/artist/48gz5buWhHx61KHK7qmvRn" target="_blank" rel="noopener">Spotify ↗</a>
@@ -150,16 +150,21 @@
           msg.textContent = b.error === 'bad_email' ? 'That email doesn’t look right.'
                           : b.error === 'unknown_demo' ? 'This demo isn’t up anymore.'
                           : 'Something went wrong. Try again in a minute.';
-          btn.disabled = false; btn.textContent = 'Send me the demo'; return;
+          btn.disabled = false; btn.textContent = 'Send me the demos'; return;
         }
         $('[data-done-title]').textContent = b.title || title;
         $('[data-done-text]').textContent = b.emailed ? 'Check your inbox. You can also listen here.'
           : b.repeat ? 'You already asked for this one. Here it is.'
           : 'Here it is.';
-        if (b.url) $('[data-audio]').src = b.url;
+        var box = $('[data-tracks]'); box.innerHTML = '';
+        (b.tracks || []).forEach(function(t){
+          var l = document.createElement('p'); l.className = 'eyebrow'; l.style.color = '#507070'; l.style.margin = '10px 0 4px'; l.textContent = t.title;
+          var a = document.createElement('audio'); a.controls = true; a.preload = 'none'; a.src = t.url;
+          box.appendChild(l); box.appendChild(a);
+        });
         show('done');
       })
-      .catch(function(){ msg.textContent = 'Something went wrong. Try again in a minute.'; btn.disabled = false; btn.textContent = 'Send me the demo'; });
+      .catch(function(){ msg.textContent = 'Something went wrong. Try again in a minute.'; btn.disabled = false; btn.textContent = 'Send me the demos'; });
   });
 })();
 </script>
