@@ -649,17 +649,18 @@
 // Ro: fill in each song's three story fields in your own words. Empty fields are hidden,
 // and a song with no story yet shows "Story coming soon".
 // demo: the slug of a live demo in api/_demos.js (léosol.com/demo/<slug>), or '' for none.
+// video: the music video's YouTube link or id (e.g. 'https://youtu.be/abc123XYZ_-'), or '' for none.
 var SONGS = [
   { title: 'Not A Leo', from: 'This Tim3/4 Charm · Track 1', status: 'ep',
-    about: 'Me trying to give love another chance after I struggled to get back up from my last love experience. I try acting all romantic for her, and my favorite lyric is “Don’t talk to me like that baby, I learned a whole language for you (aprendi como amar).” I talk about tattoos as permanent emotional marks someone leaves on you, and how I’m trying to get back up after the last time. The song has a hopeful vibe, the attitude I look at any new relationship with: sheer hope that it will work out, and lovey-doveyness. At the end there’s a confession, “every tattoo makes me bleed,” meaning I might not be fully ready to commit yet. So I’m asking her to take the lead (like a Leo would), because if I do, I might just ruin everything.', making: '', meaning: '', demo: '' },
+    about: 'Me trying to give love another chance after I struggled to get back up from my last love experience. I try acting all romantic for her, and my favorite lyric is “Don’t talk to me like that baby, I learned a whole language for you (aprendi como amar).” I talk about tattoos as permanent emotional marks someone leaves on you, and how I’m trying to get back up after the last time. The song has a hopeful vibe, the attitude I look at any new relationship with: sheer hope that it will work out, and lovey-doveyness. At the end there’s a confession, “every tattoo makes me bleed,” meaning I might not be fully ready to commit yet. So I’m asking her to take the lead (like a Leo would), because if I do, I might just ruin everything.', making: '', meaning: '', demo: '', video: '' },
   { title: 'Circles', from: 'This Tim3/4 Charm · Track 2', status: 'ep',
-    about: 'Sheer desperation for it to work out. The reason we aren’t working isn’t really about us, it’s about the timing. I’m trying to convince you there’s nothing wrong with either of us, but to a certain extent I sound off-putting. The chorus fully shows off my desperation, trying to persuade her and convince you I’m not bad. In the second verse I start letting some anger show, a different style from Not A Leo, and by the second chorus it’s fuller and more who I am as a person. I mixed the outro so it sounds like an explosion of thoughts, me going crazy after she says it’s over, with my desperation from earlier (“say you just want to play with my heart,” “I don’t mind, I’m with you right now and it’s fine”). The last words I say are “I might just fall apart,” and the piano and chorus after that show I’ve gone off the rails.', making: '', meaning: '', demo: '' },
+    about: 'Sheer desperation for it to work out. The reason we aren’t working isn’t really about us, it’s about the timing. I’m trying to convince you there’s nothing wrong with either of us, but to a certain extent I sound off-putting. The chorus fully shows off my desperation, trying to persuade her and convince you I’m not bad. In the second verse I start letting some anger show, a different style from Not A Leo, and by the second chorus it’s fuller and more who I am as a person. I mixed the outro so it sounds like an explosion of thoughts, me going crazy after she says it’s over, with my desperation from earlier (“say you just want to play with my heart,” “I don’t mind, I’m with you right now and it’s fine”). The last words I say are “I might just fall apart,” and the piano and chorus after that show I’ve gone off the rails.', making: '', meaning: '', demo: '', video: '' },
   { title: 'Stolen Art: Her World', from: 'This Tim3/4 Charm · Track 3', status: 'ep',
-    about: 'This one takes a huge twist: I stop singing and go straight to rapping. Full story coming soon.', making: '', meaning: '', demo: '' },
+    about: 'This one takes a huge twist: I stop singing and go straight to rapping. Full story coming soon.', making: '', meaning: '', demo: '', video: '' },
   { title: 'Contemporary Clown', from: 'This Tim3/4 Charm · Track 4', status: 'ep',
-    about: 'After the talking stage was over, a reflection on myself afterwards. The evil beat and the flows I take on show that I’m just an evil guy who doesn’t have the same type of love I used to have. The last verse is a note to someone I haven’t talked about yet, who could be confused for the person the EP is about, but you’ll have to stay tuned for that one. I say “I’m not who I wanted to be six months ago,” because this is six months later, after junior year is over, and the talking stage just absorbed my junior year. I have so many ad-libs and different flows to show how split I am as a person right now, leading into what’s going to happen on the next EP.', making: '', meaning: '', demo: '' },
+    about: 'After the talking stage was over, a reflection on myself afterwards. The evil beat and the flows I take on show that I’m just an evil guy who doesn’t have the same type of love I used to have. The last verse is a note to someone I haven’t talked about yet, who could be confused for the person the EP is about, but you’ll have to stay tuned for that one. I say “I’m not who I wanted to be six months ago,” because this is six months later, after junior year is over, and the talking stage just absorbed my junior year. I have so many ad-libs and different flows to show how split I am as a person right now, leading into what’s going to happen on the next EP.', making: '', meaning: '', demo: '', video: '' },
   { title: 'Late At Night', from: 'Single', status: 'out',
-    about: '', making: '', meaning: 'My first song ever.', demo: '' }
+    about: '', making: '', meaning: 'My first song ever.', demo: '', video: '' }
 ];
 var EP_RELEASE = new Date('2026-12-18T05:00:00Z'); // midnight ET, Fri Dec 18
 
@@ -703,6 +704,18 @@ var EP_RELEASE = new Date('2026-12-18T05:00:00Z'); // midnight ET, Fri Dec 18
     if (any) card.appendChild(grid);
     else card.appendChild(el('p', "font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;color:#7c8a8a;margin:0;", 'Story coming soon.'));
 
+    var vid = (s.video || '').match(/(?:youtu\.be\/|v=|embed\/|shorts\/)?([A-Za-z0-9_-]{11})(?:[?&#].*)?$/);
+    if (vid) {
+      var wrap = el('div', 'position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;margin-top:22px;background:#2B3032;');
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + vid[1] + '?rel=0';
+      f.title = s.title + ' (music video)';
+      f.loading = 'lazy';
+      f.allow = 'accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+      f.setAttribute('allowfullscreen', '');
+      f.setAttribute('style', 'position:absolute;inset:0;width:100%;height:100%;border:0;');
+      wrap.appendChild(f); card.appendChild(wrap);
+    }
     var row = el('div', 'display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;');
     if (s.demo) {
       var a = el('a', 'text-decoration:none;font-size:13px;color:#F2EEE7;background:#2B3032;border-radius:100px;padding:10px 20px;', 'Get the demo ↗');
