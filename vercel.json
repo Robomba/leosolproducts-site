@@ -5,7 +5,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
         },
         {
           "key": "X-Frame-Options",
@@ -48,6 +48,46 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/demo",
+      "has": [
+        {
+          "type": "host",
+          "value": "xn--losol-bsa.com"
+        }
+      ],
+      "destination": "/artist-site/demo.html"
+    },
+    {
+      "source": "/demo/:slug",
+      "has": [
+        {
+          "type": "host",
+          "value": "xn--losol-bsa.com"
+        }
+      ],
+      "destination": "/artist-site/demo.html"
+    },
+    {
+      "source": "/demo",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.xn--losol-bsa.com"
+        }
+      ],
+      "destination": "/artist-site/demo.html"
+    },
+    {
+      "source": "/demo/:slug",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.xn--losol-bsa.com"
+        }
+      ],
+      "destination": "/artist-site/demo.html"
+    },
     {
       "source": "/setcheck",
       "destination": "/setcheck.html"
