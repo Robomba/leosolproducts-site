@@ -41,6 +41,7 @@
   ::selection { background: rgba(121,189,184,.4); }
   .ls-desk { display:flex; }
   .ls-mob { display:none; }
+  .ls-hero > div { min-width:0; }
   .ls-rise { animation: ls-rise .7s cubic-bezier(.22,1,.36,1) both; }
 	  @media (max-width: 880px){
 	    .ls-desk { display:none !important; }
@@ -138,22 +139,8 @@
 
   <!-- ================= HEADER ================= -->
   <header style="position:sticky;top:0;z-index:40;backdrop-filter:blur(14px);background:linear-gradient(180deg, rgba(242,238,231,.82), rgba(242,238,231,.5));border-bottom:1px solid rgba(43,48,50,.1);">
-    <!-- domain switcher strip (desktop) -->
-    <div class="ls-desk ls-pad" style="align-items:center;gap:15px;max-width:1200px;margin:0 auto;padding:9px 40px;">
-      <nav aria-label="Switch site" style="display:flex;align-items:center;gap:15px;">
-        <a href="#" data-nav="home" aria-current="page" style="display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:12px;letter-spacing:.02em;color:#2B3032;font-weight:500;">
-          <span style="width:5px;height:5px;border-radius:50%;background:#79BDB8;box-shadow:0 0 9px rgba(121,189,184,.75);"></span>
-          <span>Artist · léosol.com</span>
-        </a>
-        <span style="width:1px;height:12px;background:rgba(43,48,50,.16);"></span>
-        <a class="h1" href="https://leosolproducts.com/" aria-label="Go to Léo Sol Products site" style="display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-size:12px;letter-spacing:.02em;color:#7c8a8a;font-weight:400;opacity:.9;transition:color .3s ease,opacity .3s ease;">
-          <span>Products · leosolproducts.com</span>
-          <span style="font-size:11px;opacity:.75;">↗</span>
-        </a>
-      </nav>
-    </div>
     <!-- main nav (desktop) -->
-    <div class="ls-desk ls-pad" style="align-items:center;justify-content:space-between;gap:26px;max-width:1200px;margin:0 auto;padding:6px 40px 16px;border-top:1px solid rgba(43,48,50,.07);">
+    <div class="ls-desk ls-pad" style="align-items:center;justify-content:space-between;gap:26px;max-width:1200px;margin:0 auto;padding:16px 40px 16px;">
       <a href="#" data-nav="home" style="text-decoration:none;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:26px;letter-spacing:-.01em;color:#2B3032;line-height:1;">Léo Sol</a>
       <nav aria-label="Primary" style="display:flex;align-items:center;gap:30px;">
         
@@ -201,18 +188,6 @@
   <div data-menu-close data-backdrop style="position:fixed;inset:0;z-index:50;background:rgba(43,48,50,.32);opacity:0;pointer-events:none;transition:opacity .4s ease;backdrop-filter:blur(2px);"></div>
   <div role="dialog" aria-label="Site menu" data-sheet style="position:fixed;left:0;right:0;bottom:0;z-index:51;background:#F3EFE8;border-radius:26px 26px 0 0;padding:16px 26px 34px;transform:translateY(105%);opacity:0;pointer-events:none;transition:transform .5s cubic-bezier(.22,1,.36,1),opacity .3s ease;box-shadow:0 -24px 60px -26px rgba(20,28,30,.5);">
     <div style="width:40px;height:4px;border-radius:100px;background:rgba(43,48,50,.16);margin:0 auto 22px;"></div>
-    <p style="font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:#7c8a8a;font-weight:600;margin:0 0 13px;">You are on</p>
-    <div style="display:flex;flex-direction:column;gap:14px;padding-bottom:18px;border-bottom:1px solid rgba(43,48,50,.12);">
-      <a href="#" data-nav="home" aria-current="page" style="display:flex;align-items:center;gap:10px;text-decoration:none;font-size:15px;color:#2B3032;font-weight:500;">
-        <span style="width:6px;height:6px;border-radius:50%;background:#79BDB8;box-shadow:0 0 9px rgba(121,189,184,.75);"></span>
-        <span style="flex:1;">Artist · léosol.com</span>
-      </a>
-      <a href="https://leosolproducts.com/" style="display:flex;align-items:center;gap:10px;text-decoration:none;font-size:15px;color:#7c8a8a;font-weight:400;">
-        <span style="width:6px;height:6px;border-radius:50%;background:transparent;"></span>
-        <span style="flex:1;">Products · leosolproducts.com</span>
-        <span style="font-size:13px;opacity:.7;">↗</span>
-      </a>
-    </div>
     <div style="display:flex;flex-direction:column;padding-top:6px;">
       
         <a href="#" data-nav="music" data-navlink="music" style="display:flex;align-items:center;gap:12px;text-decoration:none;font-size:17px;font-family:'Cormorant Garamond',serif;color:#5f7b7a;font-weight:400;padding:13px 0;">
@@ -261,7 +236,7 @@
           <p style="font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:#507070;font-weight:600;margin:0 0 22px;">Amateur Singer</p>
           <h1 style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(4.2rem,11vw,8.4rem);line-height:.86;letter-spacing:-.035em;margin:0 0 22px;">Léo Sol</h1>
           <!-- EP pill -->
-          <a class="h43" href="#" data-nav="songs" style="display:inline-flex;align-items:center;gap:12px;text-decoration:none;background:#2B3032;color:#F2EEE7;border-radius:100px;padding:9px 18px 9px 10px;margin:0 0 30px;box-shadow:0 20px 40px -26px rgba(30,40,42,.8);transition:transform .3s ease,background .3s ease;">
+          <a class="h43" href="#" data-nav="songs" style="max-width:100%;flex-wrap:wrap;row-gap:6px;display:inline-flex;align-items:center;gap:12px;text-decoration:none;background:#2B3032;color:#F2EEE7;border-radius:100px;padding:9px 18px 9px 10px;margin:0 0 30px;box-shadow:0 20px 40px -26px rgba(30,40,42,.8);transition:transform .3s ease,background .3s ease;">
             <span style="font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;background:#C49C61;color:#2B3032;border-radius:100px;padding:5px 10px;white-space:nowrap;" data-ep-badge>New EP</span>
             <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;line-height:1;white-space:nowrap;">This Tim3/4 Charm</span>
             <span style="font-size:12px;opacity:.8;white-space:nowrap;" data-ep-when>Out Fri, Dec 18</span>
@@ -282,6 +257,17 @@
             </a>
             <a class="h29" href="https://www.youtube.com/@Leo_Sol8" target="_blank" rel="noopener" aria-label="Léo Sol on YouTube" style="display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;background:rgba(255,255,255,.55);border:1px solid rgba(43,48,50,.1);border-radius:14px;padding:14px 16px;transition:transform .3s ease,border-color .3s ease,background .3s ease;">
               <span class="ls-app-label"><span class="ls-app-icon youtube" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9.5 8.2v7.6l6.4-3.8-6.4-3.8Z" fill="currentColor"/></svg></span><span style="font-size:15px;color:#2B3032;font-weight:500;">YouTube</span></span>
+              <span style="font-size:13px;color:#507070;">↗</span>
+            </a>
+          </div>
+          <p style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#7c8a8a;font-weight:600;margin:22px 0 12px;">Short videos</p>
+          <div class="ls-link-grid" style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;max-width:520px;">
+            <a class="h30" href="https://www.tiktok.com/@leo_sol88" target="_blank" rel="noopener" aria-label="Léo Sol on TikTok" style="display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;background:rgba(255,255,255,.55);border:1px solid rgba(43,48,50,.1);border-radius:14px;padding:14px 16px;transition:transform .3s ease,border-color .3s ease,background .3s ease;">
+              <span class="ls-app-label"><span class="ls-app-icon tiktok" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M14 4v10.2a3.3 3.3 0 1 1-3.3-3.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M14 4c.4 2.3 2 3.9 4.4 4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span style="font-size:15px;color:#2B3032;font-weight:500;">TikTok</span></span>
+              <span style="font-size:13px;color:#507070;">↗</span>
+            </a>
+            <a class="h31" href="https://www.instagram.com/leosol3/" target="_blank" rel="noopener" aria-label="Léo Sol on Instagram" style="display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;background:rgba(255,255,255,.55);border:1px solid rgba(43,48,50,.1);border-radius:14px;padding:14px 16px;transition:transform .3s ease,border-color .3s ease,background .3s ease;">
+              <span class="ls-app-label"><span class="ls-app-icon instagram" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="5" y="5" width="14" height="14" rx="4" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.8"/><circle cx="16.3" cy="7.7" r="1" fill="currentColor"/></svg></span><span style="font-size:15px;color:#2B3032;font-weight:500;">Instagram</span></span>
               <span style="font-size:13px;color:#507070;">↗</span>
             </a>
           </div>
@@ -330,6 +316,15 @@
       </a>
     </section>
 
+    <!-- VIDEOS: filled from /api/videos (new long-form YouTube uploads show up by themselves; hidden when there are none) -->
+    <section data-videos hidden class="ls-pad" style="max-width:1200px;margin:0 auto;padding:20px 40px 40px;">
+      <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:26px;">
+        <h2 style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.02em;margin:0;">Videos</h2>
+        <a class="h13" href="https://www.youtube.com/@Leo_Sol8" target="_blank" rel="noopener" style="text-decoration:none;font-size:12.5px;letter-spacing:.02em;color:#507070;white-space:nowrap;">YouTube ↗</a>
+      </div>
+      <div data-video-list class="ls-2col" style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;"></div>
+    </section>
+
     <!-- VISUAL STRIP -->
     <section class="ls-pad" style="max-width:1200px;margin:0 auto;padding:20px 40px 40px;">
       <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:26px;">
@@ -357,7 +352,7 @@
 
     <!-- ABOUT TEASER -->
 	    <section data-about-teaser class="ls-pad" style="max-width:1000px;margin:0 auto;padding:60px 40px 40px;text-align:center;">
-      <p style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.28;letter-spacing:-.015em;color:#2B3032;margin:0 0 24px;">Léo Sol is a 21 year old college student.</p>
+      <p style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.28;letter-spacing:-.015em;color:#2B3032;margin:0 0 24px;">Trying to just show who I am</p>
       <a class="h16" href="#" data-nav="about" style="text-decoration:none;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:#507070;border-bottom:1px solid rgba(80,112,112,.4);padding-bottom:3px;">Read more</a>
     </section>
   </div>
@@ -377,10 +372,12 @@
         <p style="font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:#C49C61;font-weight:600;margin:0 0 14px;">Now playing</p>
         <h2 style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:clamp(2.4rem,5vw,3.6rem);line-height:1;margin:0 0 22px;">Late At Night</h2>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:420px;">
-          <a class="h17" href="https://open.spotify.com/artist/48gz5buWhHx61KHK7qmvRn?si=6xuZyBgtQoWh4kRtg1sHYg" target="_blank" rel="noopener" style="text-decoration:none;text-align:center;font-size:13px;color:#F2EEE7;background:#2B3032;border-radius:12px;padding:13px;transition:background .3s ease;">Spotify ↗</a>
-          <a class="h18" href="https://music.apple.com/us/artist/léo-sol/959689512" target="_blank" rel="noopener" style="text-decoration:none;text-align:center;font-size:13px;color:#2B3032;border:1px solid rgba(43,48,50,.2);border-radius:12px;padding:13px;transition:border-color .3s ease;">Apple Music ↗</a>
+          <a class="h17" href="https://open.spotify.com/artist/48gz5buWhHx61KHK7qmvRn" target="_blank" rel="noopener" style="text-decoration:none;text-align:center;font-size:13px;color:#F2EEE7;background:#2B3032;border-radius:12px;padding:13px;transition:background .3s ease;">Spotify ↗</a>
+          <a class="h18" href="https://music.apple.com/us/artist/l%C3%A9o-sol/959689512" target="_blank" rel="noopener" style="text-decoration:none;text-align:center;font-size:13px;color:#2B3032;border:1px solid rgba(43,48,50,.2);border-radius:12px;padding:13px;transition:border-color .3s ease;">Apple Music ↗</a>
           <a class="h19" href="https://on.soundcloud.com/jNH9nKQ5KQEPR1El64" target="_blank" rel="noopener" style="text-decoration:none;text-align:center;font-size:13px;color:#2B3032;border:1px solid rgba(43,48,50,.2);border-radius:12px;padding:13px;transition:border-color .3s ease;">SoundCloud ↗</a>
           <a class="h20" href="https://www.youtube.com/@Leo_Sol8" target="_blank" rel="noopener" style="text-decoration:none;text-align:center;font-size:13px;color:#2B3032;border:1px solid rgba(43,48,50,.2);border-radius:12px;padding:13px;transition:border-color .3s ease;">YouTube ↗</a>
+          <a class="h20" href="https://www.tiktok.com/@leo_sol88" target="_blank" rel="noopener" style="text-decoration:none;text-align:center;font-size:13px;color:#2B3032;border:1px solid rgba(43,48,50,.2);border-radius:12px;padding:13px;transition:border-color .3s ease;">TikTok ↗</a>
+          <a class="h20" href="https://www.instagram.com/leosol3/" target="_blank" rel="noopener" style="text-decoration:none;text-align:center;font-size:13px;color:#2B3032;border:1px solid rgba(43,48,50,.2);border-radius:12px;padding:13px;transition:border-color .3s ease;">Instagram ↗</a>
         </div>
       </div>
     </div>
@@ -510,12 +507,12 @@
     <div style="height:28px;"></div>
 		    <div class="ls-3col ls-link-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;">
 	      
-	        <a class="h26" href="https://open.spotify.com/artist/48gz5buWhHx61KHK7qmvRn?si=6xuZyBgtQoWh4kRtg1sHYg" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:space-between;text-decoration:none;background:rgba(255,255,255,.42);border:1px solid rgba(43,48,50,.1);border-radius:14px;padding:18px 20px;transition:transform .3s ease,border-color .3s ease,background .3s ease;">
+	        <a class="h26" href="https://open.spotify.com/artist/48gz5buWhHx61KHK7qmvRn" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:space-between;text-decoration:none;background:rgba(255,255,255,.42);border:1px solid rgba(43,48,50,.1);border-radius:14px;padding:18px 20px;transition:transform .3s ease,border-color .3s ease,background .3s ease;">
 	          <span class="ls-app-label"><span class="ls-app-icon spotify" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5.6 8.8c4.6-1.4 9.6-.8 13.2 1.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M6.7 12.2c3.7-1 7.5-.6 10.5 1.1" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/><path d="M7.6 15.4c2.8-.7 5.3-.4 7.6.9" stroke="currentColor" stroke-width="1.55" stroke-linecap="round"/></svg></span><span style="font-size:15px;color:#2B3032;font-weight:500;">Spotify</span></span>
 	          <span style="font-size:12px;color:#79BDB8;">↗</span>
 	        </a>
 	      
-	        <a class="h27" href="https://music.apple.com/us/artist/léo-sol/959689512" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:space-between;text-decoration:none;background:rgba(255,255,255,.42);border:1px solid rgba(43,48,50,.1);border-radius:14px;padding:18px 20px;transition:transform .3s ease,border-color .3s ease,background .3s ease;">
+	        <a class="h27" href="https://music.apple.com/us/artist/l%C3%A9o-sol/959689512" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:space-between;text-decoration:none;background:rgba(255,255,255,.42);border:1px solid rgba(43,48,50,.1);border-radius:14px;padding:18px 20px;transition:transform .3s ease,border-color .3s ease,background .3s ease;">
 	          <span class="ls-app-label"><span class="ls-app-icon apple" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M16.8 4.8v10.3a3.1 3.1 0 1 1-1.5-2.7V7.2L9.4 8.4v8.3a3.1 3.1 0 1 1-1.5-2.7V6.9l8.9-2.1Z" fill="currentColor"/></svg></span><span style="font-size:15px;color:#2B3032;font-weight:500;">Apple Music</span></span>
 	          <span style="font-size:12px;color:#79BDB8;">↗</span>
 	        </a>
@@ -561,9 +558,9 @@
       </div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px 20px;">
         
-          <a class="h35" href="https://open.spotify.com/artist/48gz5buWhHx61KHK7qmvRn?si=6xuZyBgtQoWh4kRtg1sHYg" target="_blank" rel="noopener" style="text-decoration:none;font-size:13px;color:#5f7b7a;padding:5px 0;transition:color .3s ease;">Spotify</a>
+          <a class="h35" href="https://open.spotify.com/artist/48gz5buWhHx61KHK7qmvRn" target="_blank" rel="noopener" style="text-decoration:none;font-size:13px;color:#5f7b7a;padding:5px 0;transition:color .3s ease;">Spotify</a>
         
-          <a class="h36" href="https://music.apple.com/us/artist/léo-sol/959689512" target="_blank" rel="noopener" style="text-decoration:none;font-size:13px;color:#5f7b7a;padding:5px 0;transition:color .3s ease;">Apple Music</a>
+          <a class="h36" href="https://music.apple.com/us/artist/l%C3%A9o-sol/959689512" target="_blank" rel="noopener" style="text-decoration:none;font-size:13px;color:#5f7b7a;padding:5px 0;transition:color .3s ease;">Apple Music</a>
         
           <a class="h37" href="https://on.soundcloud.com/jNH9nKQ5KQEPR1El64" target="_blank" rel="noopener" style="text-decoration:none;font-size:13px;color:#5f7b7a;padding:5px 0;transition:color .3s ease;">SoundCloud</a>
         
@@ -730,6 +727,30 @@ var EP_RELEASE = new Date('2026-12-18T05:00:00Z'); // midnight ET, Fri Dec 18
   });
 })();
 
+
+// ================= VIDEOS (auto from YouTube, long-form only) =================
+(function(){
+  var sec = document.querySelector('[data-videos]'), list = document.querySelector('[data-video-list]');
+  if (!sec || !list || !window.fetch) return;
+  fetch('/api/videos').then(function(r){ return r.ok ? r.json() : { videos: [] }; }).then(function(d){
+    var v = (d.videos || []).slice(0, 4);
+    if (!v.length) return;
+    v.forEach(function(x){
+      if (!/^[A-Za-z0-9_-]{11}$/.test(x.id)) return;
+      var w = document.createElement('div');
+      w.setAttribute('style', 'position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#2B3032;box-shadow:0 30px 60px -44px rgba(30,40,42,.6);');
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + x.id + '?rel=0';
+      f.title = x.title || 'Léo Sol video';
+      f.loading = 'lazy';
+      f.allow = 'accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+      f.setAttribute('allowfullscreen', '');
+      f.setAttribute('style', 'position:absolute;inset:0;width:100%;height:100%;border:0;');
+      w.appendChild(f); list.appendChild(w);
+    });
+    if (list.children.length) sec.hidden = false;
+  }).catch(function(){});
+})();
 </script>
 </body>
 </html>
